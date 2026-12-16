@@ -20,7 +20,7 @@ env:
 jobs:
   test:
     name: Unit tests (iOS Simulator)
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
@@ -45,7 +45,7 @@ jobs:
 
   demo:
     name: Demo (${{ matrix.name }})
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     timeout-minutes: 30
     strategy:
       fail-fast: false
@@ -73,7 +73,7 @@ jobs:
 
   framework:
     name: Framework / Carthage (${{ matrix.name }})
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     timeout-minutes: 30
     strategy:
       fail-fast: false
@@ -98,7 +98,7 @@ jobs:
 
   spm:
     name: Swift Package (${{ matrix.name }})
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     timeout-minutes: 30
     strategy:
       fail-fast: false
@@ -125,7 +125,7 @@ jobs:
 
   podspec:
     name: CocoaPods lint
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
